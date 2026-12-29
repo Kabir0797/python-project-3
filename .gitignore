@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.venv/
+students_data.json
+report_*.txt
